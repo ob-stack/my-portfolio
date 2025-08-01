@@ -419,7 +419,7 @@
         "peerDependencies": {
           "@babel/core": "^7.0.0-0"
         }
-      },
+      }, 
       "sha512-G5eDKsu50udECw7DL2AcsysXiQyB7Nfg521t2OAJ4tbfTJ27doHLeF/vlI1NZGlLdbb/v+ibvtL1YBQqYOwJGg=="
     ],
     "@babel/plugin-transform-modules-commonjs": [

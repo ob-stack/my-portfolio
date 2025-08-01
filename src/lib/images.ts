@@ -49,7 +49,7 @@ import DavidLeeAvatar from "../../public/images/avatars/david-lee.png";
 import EmilyWhiteAvatar from "../../public/images/avatars/emily-white.png";
 
 // --- Common Images & Placeholders ---
-import ProfilePlaceholder from "../../public/images/profile-placeholder.png";
+import ProfilePlaceholder from "../../public/images/profile-placeholder2.jpg";
 import ProjectPlaceholder from "../../public/images/project-placeholder.png";
 import DefaultAvatar from "../../public/images/avatars/default-avatar.png";
 

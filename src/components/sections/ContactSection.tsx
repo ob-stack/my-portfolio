@@ -8,29 +8,29 @@ import Link from "next/link";
 
 const contactDetails = [
   {
-    name: "Email",
-    value: "dhlananh2309@gmail.com",
-    href: "mailto:dhlananh2309@gmail.com",
-    icon: FaEnvelope,
+    name: 'Email',
+    value: 'daltondanberg464@gmail.com',
+    href: 'mailto:daltondanberg464@gmail.com',
+    icon: FaEnvelope
   },
   {
-    name: "LinkedIn",
-    value: "linkedin.com/in/dhlananh",
-    href: "https://linkedin.com/in/dhlananh",
-    icon: FaLinkedin,
+    name: 'LinkedIn',
+    value: 'linkedin.com/in/dalton',
+    href: 'https://linkedin.com/in/dalton',
+    icon: FaLinkedin
   },
   {
-    name: "GitHub",
-    value: "github.com/dhlananhh",
-    href: "https://github.com/dhlananhh",
-    icon: FaGithub,
+    name: 'GitHub',
+    value: 'github.com/dhlananhh',
+    href: 'https://github.com/dhlananhh',
+    icon: FaGithub
   },
   {
-    name: "Instagram",
-    value: "instagram.com/dhlananh",
-    href: "https://instagram.com/dhlananh",
-    icon: FaInstagram,
-  },
+    name: 'Instagram',
+    value: 'instagram.com/dhlananh',
+    href: 'https://instagram.com/dhlananh',
+    icon: FaInstagram
+  }
 ];
 
 const currentStatus = "Available for freelance work and full-time opportunities";

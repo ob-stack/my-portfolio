@@ -6,7 +6,7 @@
     width="800"
   />
   <h1>
-    <b>✨ Lan Anh's 3D Developer Portfolio ✨</b>
+    <b>✨ Dalton Danberg's 3D Developer Portfolio ✨</b>
   </h1>
   <p>
     A dynamic and interactive personal portfolio built with Next.js, Framer Motion, and Three.js, designed to showcase my journey and skills as a modern Web Developer.
@@ -323,15 +323,15 @@ Here's a visual tour of the portfolio, showcasing its key sections and clean, mo
 </p>
 
 <div align="left">
-  <a href="https://linkedin.com/in/dhlananh" target="_blank" rel="noopener noreferrer">
+  <a href="https://linkedin.com/in/dalton" target="_blank" rel="noopener noreferrer">
     <img
       src="https://img.shields.io/badge/LinkedIn-dhlananh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-  <a href="mailto:dhlananh2309@gmail.com">
+  <a href="mailto:daltondanberg464@gmail.com">
     <img
-      src="https://img.shields.io/badge/Gmail-dhlananh2309@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      src="https://img.shields.io/badge/Gmail-daltondanberg464@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Gmail"
     />
   </a>
